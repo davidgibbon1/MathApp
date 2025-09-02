@@ -1,0 +1,12 @@
+{
+  "id": "arithmetic_a1",
+  "title": "Arithmetic A1",
+  "questions": [
+    { "id": "a1_q1", "prompt": "2 + 3 = ?", "answer": 5, "choices": [3, 4, 5, 6] },
+    { "id": "a1_q2", "prompt": "7 − 4 = ?", "answer": 3, "choices": [2, 3, 4, 5] },
+    { "id": "a1_q3", "prompt": "3 × 4 = ?", "answer": 12, "choices": [9, 10, 11, 12] },
+    { "id": "a1_q4", "prompt": "12 ÷ 3 = ?", "answer": 4, "choices": [2, 3, 4, 6] },
+    { "id": "a1_q5", "prompt": "5 + 6 = ?", "answer": 11, "choices": [10, 11, 12, 13] }
+  ]
+}
+
